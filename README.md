@@ -28,7 +28,7 @@ In your app module `build.gradle.kts` (or `build.gradle`)
 
 ```kotlin
 dependencies {
-    implementation("com.github.ampfarisaho:filecrawler:1.0.0")
+    implementation("com.github.ampfarisaho:filecrawler:1.0.1")
 }
 ```
 
